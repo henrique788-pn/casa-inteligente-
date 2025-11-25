@@ -29,19 +29,19 @@
                         </label>
                 </div>
                 <h3 class= "dispositivo-title">Lâmpada da Sala</h3>
-                <h3 class="dispositivo-status">Desligada</h3>  
+                <h3 class="dispositivo-status" id="lamp-sala-texto">Desligada</h3>  
                 </div>
                 <!-- CORTINA DA SALA -->
                 <div class="dispositivo-card" data-type="cortina">
                     <div>
                         <p>🪟</p>
                         <label for="">
-                            <input type="checkbox" class="dispositivo-slider" id="cort-sala">
+                            <input type="checkbox" class="dispositivo-slider" id = "cortinaligada">
                             <span class="slider"></span>
                         </label>
                     </div>
                     <h3 class="dispositivo-title">Cortina</h3>
-                    <h3 class="dispositivo-status">Fechada</h3>
+                    <h3 class="dispositivo-status" id="cort-sala"> Fechada </h3>
                 </div>
                 <!-- PORTA -->
                 <div class="dispositivo-card" data-type="porta">
@@ -53,7 +53,7 @@
                         </label>
                     </div>
                     <h3 class="dispositivo-title">Porta</h3>
-                    <h3 class="dispositivo-status">Fechada</h3>
+                    <h3 class="dispositivo-status" id="port-sala">/h3>Fechada</h3>
                 </div>
                 </div>
         </section>
@@ -66,25 +66,25 @@
                     <div>
                         <p>💡</p>
                         <label for="">
-                            <input type="checkbox" class="dispositivo-slider" id="lamp-cozinha">
+                            <input type="checkbox" class="dispositivo-slider" 
                             <span class="slider"></span>
                            
                         </label>
                     </div>
                     <h3 class="dispositivo-title">Lâmpada Cozinha</h3>
-                    <h3 class="dispositivo-status">Desligada</h3>
+                    <h3 class="dispositivo-status" id="lamp-cozinha">/h3>Desligada</h3>
                 </div>
                 <!-- EXAUSTOR -->
                 <div class="dispositivo-card" data-type="exaustor">
                     <div>
                         <p>🥘</p>
                         <label>
-                            <input type="checkbox" class="dispositivo-slider" id="exaus-cozinha">
+                            <input type="checkbox" class="dispositivo-slider" 
                             <span class="slider"></span>
                         </label>
                     </div>
                     <h3 class="dispositivo-title">Exaustor</h3>
-                    <h3 class="dispositivo-status">Desligado</h3>
+                    <h3 class="dispositivo-status" id="exaus-cozinha">Desligado</h3>
                 </div>
                 </div>
         </section>
@@ -97,36 +97,36 @@
                     <div>
                         <p>💡</p>
                         <label for="">
-                            <input type="checkbox" class="dispositivo-slider" id="lamp-varanda">
+                            <input type="checkbox" class="dispositivo-slider" 
                             <span class="slider"></span>
                         </label>
                     </div>
                     <h3 class="dispositivo-title">Iluminação</h3>
-                    <h3 class="dispositivo-status">Desligada</h3>
+                    <h3 class="dispositivo-status" id="lamp-varanda">Desligada</h3>
                 </div>
                 <!-- VARAL -->
                 <div class="dispositivo-card" data-type="varal">
                     <div>
                         <p>👕</p>
                         <label for="">
-                            <input type="checkbox" class="dispositivo-slider" id="var-varanda">
+                            <input type="checkbox" class="dispositivo-slider" 
                             <span class="slider"></span>
                         </label>
                     </div>
                     <h3 class="dispositivo-title">Varal</h3>
-                    <h3 class="dispositivo-status">Fechado</h3>
+                    <h3 class="dispositivo-status"id="var-varanda">Fechado</h3>
                 </div>
                 <!-- PORTÃO -->
                 <div class="dispositivo-card" data-type="portao">
                     <div>
                         <p>🚗</p>
                         <label for="">
-                            <input type="checkbox"class="dispositivo-slider" id="port-varanda">
+                            <input type="checkbox"class="dispositivo-slider" 
                             <span class="slider"></span>
                         </label>
                     </div>
                     <h3 class="dispositivo-title">Portão</h3>
-                    <h3 class="dispositivo-status">Fechado</h3>
+                    <h3 class="dispositivo-status"id="port-varanda">Fechado</h3>
                 </div>
                 <!-- IRRIGAÇÃO -->
                 <div class="dispositivo-card" data-type="irrigacao">
@@ -138,11 +138,14 @@
                         </label>
                     </div>
                     <h3 class="dispositivo-title">Irrigação</h3>
-                    <h3 class="dispositivo-status">Desligado</h3>
+                    <h3 class="dispositivo-status" id="ir-varanda">Desligado</h3>
                 </div>
                 </div>
         </section>
     </main>
+    <!--importando a biblioteca do MQTT-->
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
  
